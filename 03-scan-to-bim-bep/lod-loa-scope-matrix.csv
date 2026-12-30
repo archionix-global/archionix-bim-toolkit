@@ -1,0 +1,7 @@
+Discipline,BIMForum LOD,USIBD LOA (v3.1),Dimensional Tolerance Band,Modeling & Deliverable Scope
+Architectural Shell & Core,LOD 300,LOA 30,+/- 5 mm to 15 mm,Exact wall assemblies doors windows slabs stairs & ceilings (orthogonal)
+Architectural Historic Facade,LOD 350,LOA 40,+/- 1 mm to 5 mm,True plumbness wall lean & heritage ornament captured
+Structural Frame & Foundations,LOD 350,LOA 30,+/- 5 mm to 12 mm,Exact steel/concrete sections columns beams slabs embeds & grid lock
+Structural Steel / Rebar Shop,LOD 400-450,LOA 40,+/- 1 mm to 5 mm,Fabrication copes bolts welds gussets & 3D rebar cages with automated BBS
+MEPF Systems & Plant Rooms,LOD 350-400,LOA 30,+/- 5 mm to 12 mm,Clash-coordinated mains sloped piping hangers NEC 110.26 & AHU clearances
+7D Facility Management Handover,LOD 450 (As-Built),LOA 30-40,Verified via CloudCompare,Record Revit/IFC 4 model + validated COBie 2.4 asset register & O&M links
